@@ -4,15 +4,15 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-04)
 
 <section class="issues">
 
 ### Closed Issues
 
-A total of 3 issues were closed in this release:
+A total of 4 issues were closed in this release:
 
-[#12822](https://github.com/stdlib-js/stdlib/issues/12822), [#16095](https://github.com/stdlib-js/stdlib/issues/16095), [#16563](https://github.com/stdlib-js/stdlib/issues/16563)
+[#12822](https://github.com/stdlib-js/stdlib/issues/12822), [#16095](https://github.com/stdlib-js/stdlib/issues/16095), [#16563](https://github.com/stdlib-js/stdlib/issues/16563), [#17028](https://github.com/stdlib-js/stdlib/issues/17028)
 
 </section>
 
@@ -24,6 +24,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`1f28c15`](https://github.com/stdlib-js/stdlib/commit/1f28c15819d296cad9db5eb9b5ae80371153663f) - **docs:** fix broken Markdown link [(#17033)](https://github.com/stdlib-js/stdlib/pull/17033) _(by Debojit Dey)_
 -   [`98e305a`](https://github.com/stdlib-js/stdlib/commit/98e305a0e0fd48ac18fa49199ed1c056e3c2659f) - **chore:** fix JavaScript lint errors [(#16576)](https://github.com/stdlib-js/stdlib/pull/16576) _(by pragyan shankar, Athan Reines)_
 -   [`b3f179a`](https://github.com/stdlib-js/stdlib/commit/b3f179aa1cd774303f83661434c5e459e1199558) - **chore:** fix EditorConfig lint errors [(#16096)](https://github.com/stdlib-js/stdlib/pull/16096) _(by Aykut Güney)_
 -   [`65dacc4`](https://github.com/stdlib-js/stdlib/commit/65dacc4c17808d7affbd10b9e643dbd77f24e2e8) - **chore:** update keywords [(#13423)](https://github.com/stdlib-js/stdlib/pull/13423) _(by Philipp Burckhardt)_
@@ -39,10 +40,11 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Aykut Güney
+-   Debojit Dey
 -   Philipp Burckhardt
 -   Sathwik Vemula
 -   pragyan shankar
