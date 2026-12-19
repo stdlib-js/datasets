@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-04)
+## Unreleased (2026-12-19)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`a08ebca`](https://github.com/stdlib-js/stdlib/commit/a08ebca9c2190de6979316ad643671bdb8c2db67) - correct data values and wage description [(#17667)](https://github.com/stdlib-js/stdlib/pull/17667)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="issues">
 
@@ -24,6 +34,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`a08ebca`](https://github.com/stdlib-js/stdlib/commit/a08ebca9c2190de6979316ad643671bdb8c2db67) - **fix:** correct data values and wage description [(#17667)](https://github.com/stdlib-js/stdlib/pull/17667) _(by Ujjwal Verma)_
 -   [`1f28c15`](https://github.com/stdlib-js/stdlib/commit/1f28c15819d296cad9db5eb9b5ae80371153663f) - **docs:** fix broken Markdown link [(#17033)](https://github.com/stdlib-js/stdlib/pull/17033) _(by Debojit Dey)_
 -   [`98e305a`](https://github.com/stdlib-js/stdlib/commit/98e305a0e0fd48ac18fa49199ed1c056e3c2659f) - **chore:** fix JavaScript lint errors [(#16576)](https://github.com/stdlib-js/stdlib/pull/16576) _(by pragyan shankar, Athan Reines)_
 -   [`b3f179a`](https://github.com/stdlib-js/stdlib/commit/b3f179aa1cd774303f83661434c5e459e1199558) - **chore:** fix EditorConfig lint errors [(#16096)](https://github.com/stdlib-js/stdlib/pull/16096) _(by Aykut Güney)_
@@ -40,13 +51,14 @@ A total of 4 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Aykut Güney
 -   Debojit Dey
 -   Philipp Burckhardt
 -   Sathwik Vemula
+-   Ujjwal Verma
 -   pragyan shankar
 
 </section>
