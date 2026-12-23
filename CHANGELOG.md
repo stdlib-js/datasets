@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-19)
+## Unreleased (2026-12-23)
 
 <section class="bug-fixes">
 
@@ -20,9 +20,9 @@
 
 ### Closed Issues
 
-A total of 4 issues were closed in this release:
+A total of 5 issues were closed in this release:
 
-[#12822](https://github.com/stdlib-js/stdlib/issues/12822), [#16095](https://github.com/stdlib-js/stdlib/issues/16095), [#16563](https://github.com/stdlib-js/stdlib/issues/16563), [#17028](https://github.com/stdlib-js/stdlib/issues/17028)
+[#12822](https://github.com/stdlib-js/stdlib/issues/12822), [#16095](https://github.com/stdlib-js/stdlib/issues/16095), [#16563](https://github.com/stdlib-js/stdlib/issues/16563), [#17027](https://github.com/stdlib-js/stdlib/issues/17027), [#17028](https://github.com/stdlib-js/stdlib/issues/17028)
 
 </section>
 
@@ -34,6 +34,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`d9b0d4b`](https://github.com/stdlib-js/stdlib/commit/d9b0d4b276ea0c546d40300d3b8d4b0dff8c70c3) - **docs:** fix broken Markdown link [(#17731)](https://github.com/stdlib-js/stdlib/pull/17731) _(by AteeqhullaKhan)_
 -   [`a08ebca`](https://github.com/stdlib-js/stdlib/commit/a08ebca9c2190de6979316ad643671bdb8c2db67) - **fix:** correct data values and wage description [(#17667)](https://github.com/stdlib-js/stdlib/pull/17667) _(by Ujjwal Verma)_
 -   [`1f28c15`](https://github.com/stdlib-js/stdlib/commit/1f28c15819d296cad9db5eb9b5ae80371153663f) - **docs:** fix broken Markdown link [(#17033)](https://github.com/stdlib-js/stdlib/pull/17033) _(by Debojit Dey)_
 -   [`98e305a`](https://github.com/stdlib-js/stdlib/commit/98e305a0e0fd48ac18fa49199ed1c056e3c2659f) - **chore:** fix JavaScript lint errors [(#16576)](https://github.com/stdlib-js/stdlib/pull/16576) _(by pragyan shankar, Athan Reines)_
@@ -51,8 +52,9 @@ A total of 4 issues were closed in this release:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
+-   AteeqhullaKhan
 -   Athan Reines
 -   Aykut Güney
 -   Debojit Dey
